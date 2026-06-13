@@ -1,2 +1,11 @@
 # Version1-tickets
-Repositorio para gestión de tickets versión 1
+
+Sistema de tickets para soporte técnico.
+
+## Estructura
+- `src/`: Código principal
+- `tickets/`: Plantillas y ejemplos de tickets
+- `docs/`: Documentación
+
+## Cómo usar
+... (a completar)
