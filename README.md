@@ -99,3 +99,16 @@ Privado por ahora (proyecto personal de aprendizaje).
 ---
 
 > Proyecto originalmente generado con create-next-app y luego extendido + estabilizado significativamente.
+=======
+# Version1-tickets
+
+Sistema de tickets para soporte técnico.
+
+## Estructura
+- `src/`: Código principal
+- `tickets/`: Plantillas y ejemplos de tickets
+- `docs/`: Documentación
+
+## Cómo usar
+... (a completar)
+>>>>>>> 98175cde8c4f7147cb3e59873f34c97fb1457529
