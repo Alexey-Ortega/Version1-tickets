@@ -1,0 +1,18 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Use SQLite file mounted in volume for MVP, or change to PostgreSQL URL later
+      DATABASE_URL: "file:/app/data/dev.db"
+      AUTH_SECRET: ${AUTH_SECRET}
+      NEXTAUTH_URL: ${NEXTAUTH_URL}
+      # Adjust depending on where Ollama is running (e.g. host.docker.internal or a specific IP)
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+    volumes:
+      - data:/app/data
+    restart: unless-stopped
+
+volumes:
+  data:

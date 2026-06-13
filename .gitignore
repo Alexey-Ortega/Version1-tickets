@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local SQLite database (dev only - do not commit for security/reliability)
+dev.db
+*.db
+prisma/dev.db
+data/
